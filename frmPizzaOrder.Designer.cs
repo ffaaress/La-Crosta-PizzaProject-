@@ -37,18 +37,18 @@
             this.rbThin = new System.Windows.Forms.RadioButton();
             this.rbThick = new System.Windows.Forms.RadioButton();
             this.rbEatIn = new System.Windows.Forms.RadioButton();
-            this.rbEatOut = new System.Windows.Forms.RadioButton();
+            this.rbTakeOut = new System.Windows.Forms.RadioButton();
             this.chkbCheese = new System.Windows.Forms.CheckBox();
-            this.chkbMushroom = new System.Windows.Forms.CheckBox();
+            this.chkbMushrooms = new System.Windows.Forms.CheckBox();
             this.chkbTomatoes = new System.Windows.Forms.CheckBox();
             this.chkbOnion = new System.Windows.Forms.CheckBox();
-            this.chkbOilves = new System.Windows.Forms.CheckBox();
-            this.chkbGreenPapper = new System.Windows.Forms.CheckBox();
+            this.chkbOlives = new System.Windows.Forms.CheckBox();
+            this.chkbGreenPappers = new System.Windows.Forms.CheckBox();
             this.lblSize = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.lblToppings = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
-            this.lblCrust = new System.Windows.Forms.Label();
+            this.lblCrustType = new System.Windows.Forms.Label();
             this.gbSize = new System.Windows.Forms.GroupBox();
             this.gbCrustType = new System.Windows.Forms.GroupBox();
             this.gbToppings = new System.Windows.Forms.GroupBox();
@@ -58,8 +58,8 @@
             this.label1 = new System.Windows.Forms.Label();
             this.lblTotalPrice = new System.Windows.Forms.Label();
             this.label8 = new System.Windows.Forms.Label();
-            this.bOrderPizza = new System.Windows.Forms.Button();
-            this.bResetForm = new System.Windows.Forms.Button();
+            this.btnOrderPizza = new System.Windows.Forms.Button();
+            this.btnResetForm = new System.Windows.Forms.Button();
             this.gbSize.SuspendLayout();
             this.gbCrustType.SuspendLayout();
             this.gbToppings.SuspendLayout();
@@ -132,7 +132,7 @@
             this.rbThin.Name = "rbThin";
             this.rbThin.Size = new System.Drawing.Size(111, 26);
             this.rbThin.TabIndex = 5;
-            this.rbThin.Tag = "10";
+            this.rbThin.Tag = "0";
             this.rbThin.Text = "Thin Crust";
             this.rbThin.UseVisualStyleBackColor = true;
             this.rbThin.CheckedChanged += new System.EventHandler(this.rbThin_CheckedChanged);
@@ -144,7 +144,7 @@
             this.rbThick.Name = "rbThick";
             this.rbThick.Size = new System.Drawing.Size(118, 26);
             this.rbThick.TabIndex = 6;
-            this.rbThick.Tag = "20";
+            this.rbThick.Tag = "10";
             this.rbThick.Text = "Thick Crust";
             this.rbThick.UseVisualStyleBackColor = true;
             this.rbThick.CheckedChanged += new System.EventHandler(this.rbThick_CheckedChanged);
@@ -160,16 +160,16 @@
             this.rbEatIn.UseVisualStyleBackColor = true;
             this.rbEatIn.CheckedChanged += new System.EventHandler(this.rbEatIn_CheckedChanged);
             // 
-            // rbEatOut
+            // rbTakeOut
             // 
-            this.rbEatOut.AutoSize = true;
-            this.rbEatOut.Location = new System.Drawing.Point(144, 40);
-            this.rbEatOut.Name = "rbEatOut";
-            this.rbEatOut.Size = new System.Drawing.Size(99, 26);
-            this.rbEatOut.TabIndex = 8;
-            this.rbEatOut.Text = "Take Out";
-            this.rbEatOut.UseVisualStyleBackColor = true;
-            this.rbEatOut.CheckedChanged += new System.EventHandler(this.rbEatOut_CheckedChanged);
+            this.rbTakeOut.AutoSize = true;
+            this.rbTakeOut.Location = new System.Drawing.Point(144, 40);
+            this.rbTakeOut.Name = "rbTakeOut";
+            this.rbTakeOut.Size = new System.Drawing.Size(99, 26);
+            this.rbTakeOut.TabIndex = 8;
+            this.rbTakeOut.Text = "Take Out";
+            this.rbTakeOut.UseVisualStyleBackColor = true;
+            this.rbTakeOut.CheckedChanged += new System.EventHandler(this.rbEatOut_CheckedChanged);
             // 
             // chkbCheese
             // 
@@ -183,17 +183,17 @@
             this.chkbCheese.UseVisualStyleBackColor = true;
             this.chkbCheese.CheckedChanged += new System.EventHandler(this.chkbCheese_CheckedChanged);
             // 
-            // chkbMushroom
+            // chkbMushrooms
             // 
-            this.chkbMushroom.AutoSize = true;
-            this.chkbMushroom.Location = new System.Drawing.Point(27, 71);
-            this.chkbMushroom.Name = "chkbMushroom";
-            this.chkbMushroom.Size = new System.Drawing.Size(117, 26);
-            this.chkbMushroom.TabIndex = 10;
-            this.chkbMushroom.Tag = "5";
-            this.chkbMushroom.Text = "Mushrooms";
-            this.chkbMushroom.UseVisualStyleBackColor = true;
-            this.chkbMushroom.CheckedChanged += new System.EventHandler(this.chkbMushroom_CheckedChanged);
+            this.chkbMushrooms.AutoSize = true;
+            this.chkbMushrooms.Location = new System.Drawing.Point(27, 71);
+            this.chkbMushrooms.Name = "chkbMushrooms";
+            this.chkbMushrooms.Size = new System.Drawing.Size(117, 26);
+            this.chkbMushrooms.TabIndex = 10;
+            this.chkbMushrooms.Tag = "5";
+            this.chkbMushrooms.Text = "Mushrooms";
+            this.chkbMushrooms.UseVisualStyleBackColor = true;
+            this.chkbMushrooms.CheckedChanged += new System.EventHandler(this.chkbMushroom_CheckedChanged);
             // 
             // chkbTomatoes
             // 
@@ -219,29 +219,29 @@
             this.chkbOnion.UseVisualStyleBackColor = true;
             this.chkbOnion.CheckedChanged += new System.EventHandler(this.chkbOnion_CheckedChanged);
             // 
-            // chkbOilves
+            // chkbOlives
             // 
-            this.chkbOilves.AutoSize = true;
-            this.chkbOilves.Location = new System.Drawing.Point(163, 71);
-            this.chkbOilves.Name = "chkbOilves";
-            this.chkbOilves.Size = new System.Drawing.Size(77, 26);
-            this.chkbOilves.TabIndex = 13;
-            this.chkbOilves.Tag = "5";
-            this.chkbOilves.Text = "Olives";
-            this.chkbOilves.UseVisualStyleBackColor = true;
-            this.chkbOilves.CheckedChanged += new System.EventHandler(this.chkbOlives_CheckedChanged);
+            this.chkbOlives.AutoSize = true;
+            this.chkbOlives.Location = new System.Drawing.Point(163, 71);
+            this.chkbOlives.Name = "chkbOlives";
+            this.chkbOlives.Size = new System.Drawing.Size(77, 26);
+            this.chkbOlives.TabIndex = 13;
+            this.chkbOlives.Tag = "5";
+            this.chkbOlives.Text = "Olives";
+            this.chkbOlives.UseVisualStyleBackColor = true;
+            this.chkbOlives.CheckedChanged += new System.EventHandler(this.chkbOlives_CheckedChanged);
             // 
-            // chkbGreenPapper
+            // chkbGreenPappers
             // 
-            this.chkbGreenPapper.AutoSize = true;
-            this.chkbGreenPapper.Location = new System.Drawing.Point(163, 107);
-            this.chkbGreenPapper.Name = "chkbGreenPapper";
-            this.chkbGreenPapper.Size = new System.Drawing.Size(139, 26);
-            this.chkbGreenPapper.TabIndex = 14;
-            this.chkbGreenPapper.Tag = "5";
-            this.chkbGreenPapper.Text = "Green Peppers";
-            this.chkbGreenPapper.UseVisualStyleBackColor = true;
-            this.chkbGreenPapper.CheckedChanged += new System.EventHandler(this.chkbGreenPapper_CheckedChanged);
+            this.chkbGreenPappers.AutoSize = true;
+            this.chkbGreenPappers.Location = new System.Drawing.Point(163, 107);
+            this.chkbGreenPappers.Name = "chkbGreenPappers";
+            this.chkbGreenPappers.Size = new System.Drawing.Size(139, 26);
+            this.chkbGreenPappers.TabIndex = 14;
+            this.chkbGreenPappers.Tag = "5";
+            this.chkbGreenPappers.Text = "Green Peppers";
+            this.chkbGreenPappers.UseVisualStyleBackColor = true;
+            this.chkbGreenPappers.CheckedChanged += new System.EventHandler(this.chkbGreenPapper_CheckedChanged);
             // 
             // lblSize
             // 
@@ -282,15 +282,15 @@
             this.label6.TabIndex = 18;
             this.label6.Text = "Crust Type:";
             // 
-            // lblCrust
+            // lblCrustType
             // 
-            this.lblCrust.AutoSize = true;
-            this.lblCrust.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCrust.Location = new System.Drawing.Point(97, 143);
-            this.lblCrust.Name = "lblCrust";
-            this.lblCrust.Size = new System.Drawing.Size(62, 15);
-            this.lblCrust.TabIndex = 19;
-            this.lblCrust.Text = "Thin Crust";
+            this.lblCrustType.AutoSize = true;
+            this.lblCrustType.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCrustType.Location = new System.Drawing.Point(97, 143);
+            this.lblCrustType.Name = "lblCrustType";
+            this.lblCrustType.Size = new System.Drawing.Size(62, 15);
+            this.lblCrustType.TabIndex = 19;
+            this.lblCrustType.Text = "Thin Crust";
             // 
             // gbSize
             // 
@@ -325,11 +325,11 @@
             // gbToppings
             // 
             this.gbToppings.BackColor = System.Drawing.Color.Transparent;
-            this.gbToppings.Controls.Add(this.chkbGreenPapper);
-            this.gbToppings.Controls.Add(this.chkbOilves);
+            this.gbToppings.Controls.Add(this.chkbGreenPappers);
+            this.gbToppings.Controls.Add(this.chkbOlives);
             this.gbToppings.Controls.Add(this.chkbOnion);
             this.gbToppings.Controls.Add(this.chkbTomatoes);
-            this.gbToppings.Controls.Add(this.chkbMushroom);
+            this.gbToppings.Controls.Add(this.chkbMushrooms);
             this.gbToppings.Controls.Add(this.chkbCheese);
             this.gbToppings.Font = new System.Drawing.Font("Monotype Corsiva", 14.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gbToppings.ForeColor = System.Drawing.Color.DarkOrange;
@@ -343,7 +343,7 @@
             // gbWhereToEat
             // 
             this.gbWhereToEat.BackColor = System.Drawing.Color.Transparent;
-            this.gbWhereToEat.Controls.Add(this.rbEatOut);
+            this.gbWhereToEat.Controls.Add(this.rbTakeOut);
             this.gbWhereToEat.Controls.Add(this.rbEatIn);
             this.gbWhereToEat.Font = new System.Drawing.Font("Monotype Corsiva", 14.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gbWhereToEat.ForeColor = System.Drawing.Color.DarkOrange;
@@ -361,7 +361,7 @@
             this.gbOrderSummary.Controls.Add(this.label1);
             this.gbOrderSummary.Controls.Add(this.lblTotalPrice);
             this.gbOrderSummary.Controls.Add(this.label8);
-            this.gbOrderSummary.Controls.Add(this.lblCrust);
+            this.gbOrderSummary.Controls.Add(this.lblCrustType);
             this.gbOrderSummary.Controls.Add(this.label6);
             this.gbOrderSummary.Controls.Add(this.lblToppings);
             this.gbOrderSummary.Controls.Add(this.label4);
@@ -418,33 +418,33 @@
             this.label8.TabIndex = 20;
             this.label8.Text = "Total Price:";
             // 
-            // bOrderPizza
+            // btnOrderPizza
             // 
-            this.bOrderPizza.BackColor = System.Drawing.Color.Gainsboro;
-            this.bOrderPizza.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.bOrderPizza.Font = new System.Drawing.Font("Monotype Corsiva", 14.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.bOrderPizza.ForeColor = System.Drawing.Color.DarkOrange;
-            this.bOrderPizza.Location = new System.Drawing.Point(177, 387);
-            this.bOrderPizza.Name = "bOrderPizza";
-            this.bOrderPizza.Size = new System.Drawing.Size(105, 35);
-            this.bOrderPizza.TabIndex = 25;
-            this.bOrderPizza.Text = "Order Pizza";
-            this.bOrderPizza.UseVisualStyleBackColor = false;
-            this.bOrderPizza.Click += new System.EventHandler(this.bOrderPizza_Click);
+            this.btnOrderPizza.BackColor = System.Drawing.Color.Gainsboro;
+            this.btnOrderPizza.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnOrderPizza.Font = new System.Drawing.Font("Monotype Corsiva", 14.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnOrderPizza.ForeColor = System.Drawing.Color.DarkOrange;
+            this.btnOrderPizza.Location = new System.Drawing.Point(177, 387);
+            this.btnOrderPizza.Name = "btnOrderPizza";
+            this.btnOrderPizza.Size = new System.Drawing.Size(105, 35);
+            this.btnOrderPizza.TabIndex = 25;
+            this.btnOrderPizza.Text = "Order Pizza";
+            this.btnOrderPizza.UseVisualStyleBackColor = false;
+            this.btnOrderPizza.Click += new System.EventHandler(this.bOrderPizza_Click);
             // 
-            // bResetForm
+            // btnResetForm
             // 
-            this.bResetForm.BackColor = System.Drawing.Color.Gainsboro;
-            this.bResetForm.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.bResetForm.Font = new System.Drawing.Font("Monotype Corsiva", 14.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.bResetForm.ForeColor = System.Drawing.Color.DarkOrange;
-            this.bResetForm.Location = new System.Drawing.Point(353, 387);
-            this.bResetForm.Name = "bResetForm";
-            this.bResetForm.Size = new System.Drawing.Size(105, 35);
-            this.bResetForm.TabIndex = 26;
-            this.bResetForm.Text = "Reset ";
-            this.bResetForm.UseVisualStyleBackColor = false;
-            this.bResetForm.Click += new System.EventHandler(this.bResetForm_Click);
+            this.btnResetForm.BackColor = System.Drawing.Color.Gainsboro;
+            this.btnResetForm.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnResetForm.Font = new System.Drawing.Font("Monotype Corsiva", 14.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnResetForm.ForeColor = System.Drawing.Color.DarkOrange;
+            this.btnResetForm.Location = new System.Drawing.Point(353, 387);
+            this.btnResetForm.Name = "btnResetForm";
+            this.btnResetForm.Size = new System.Drawing.Size(105, 35);
+            this.btnResetForm.TabIndex = 26;
+            this.btnResetForm.Text = "Reset ";
+            this.btnResetForm.UseVisualStyleBackColor = false;
+            this.btnResetForm.Click += new System.EventHandler(this.bResetForm_Click);
             // 
             // frmOrder
             // 
@@ -453,8 +453,8 @@
             this.BackColor = System.Drawing.SystemColors.Control;
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.ClientSize = new System.Drawing.Size(835, 479);
-            this.Controls.Add(this.bResetForm);
-            this.Controls.Add(this.bOrderPizza);
+            this.Controls.Add(this.btnResetForm);
+            this.Controls.Add(this.btnOrderPizza);
             this.Controls.Add(this.gbOrderSummary);
             this.Controls.Add(this.gbWhereToEat);
             this.Controls.Add(this.gbToppings);
@@ -463,6 +463,7 @@
             this.Controls.Add(this.lblTitle);
             this.Name = "frmOrder";
             this.Text = "Pizza Order";
+            this.Load += new System.EventHandler(this.frmOrder_Load);
             this.gbSize.ResumeLayout(false);
             this.gbSize.PerformLayout();
             this.gbCrustType.ResumeLayout(false);
@@ -488,18 +489,18 @@
         private System.Windows.Forms.RadioButton rbThin;
         private System.Windows.Forms.RadioButton rbThick;
         private System.Windows.Forms.RadioButton rbEatIn;
-        private System.Windows.Forms.RadioButton rbEatOut;
+        private System.Windows.Forms.RadioButton rbTakeOut;
         private System.Windows.Forms.CheckBox chkbCheese;
-        private System.Windows.Forms.CheckBox chkbMushroom;
+        private System.Windows.Forms.CheckBox chkbMushrooms;
         private System.Windows.Forms.CheckBox chkbTomatoes;
         private System.Windows.Forms.CheckBox chkbOnion;
-        private System.Windows.Forms.CheckBox chkbOilves;
-        private System.Windows.Forms.CheckBox chkbGreenPapper;
+        private System.Windows.Forms.CheckBox chkbOlives;
+        private System.Windows.Forms.CheckBox chkbGreenPappers;
         private System.Windows.Forms.Label lblSize;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label lblToppings;
         private System.Windows.Forms.Label label6;
-        private System.Windows.Forms.Label lblCrust;
+        private System.Windows.Forms.Label lblCrustType;
         private System.Windows.Forms.GroupBox gbSize;
         private System.Windows.Forms.GroupBox gbCrustType;
         private System.Windows.Forms.GroupBox gbToppings;
@@ -509,8 +510,8 @@
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label lblWhereToEat;
-        private System.Windows.Forms.Button bOrderPizza;
-        private System.Windows.Forms.Button bResetForm;
+        private System.Windows.Forms.Button btnOrderPizza;
+        private System.Windows.Forms.Button btnResetForm;
     }
 }
 

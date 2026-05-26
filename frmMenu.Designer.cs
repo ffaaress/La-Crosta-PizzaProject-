@@ -170,9 +170,9 @@
             this.label9.ForeColor = System.Drawing.Color.DarkOrange;
             this.label9.Location = new System.Drawing.Point(157, 264);
             this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(153, 21);
+            this.label9.Size = new System.Drawing.Size(148, 21);
             this.label9.TabIndex = 14;
-            this.label9.Text = ".............  $20";
+            this.label9.Text = ".............  $10";
             // 
             // label11
             // 
@@ -183,10 +183,9 @@
             this.label11.ForeColor = System.Drawing.Color.DarkOrange;
             this.label11.Location = new System.Drawing.Point(141, 238);
             this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(169, 21);
+            this.label11.Size = new System.Drawing.Size(162, 21);
             this.label11.TabIndex = 12;
-            this.label11.Text = "................  $10";
-            this.label11.Click += new System.EventHandler(this.label11_Click);
+            this.label11.Text = "................  $0";
             // 
             // label13
             // 
@@ -330,7 +329,6 @@
             this.label21.Size = new System.Drawing.Size(146, 21);
             this.label21.TabIndex = 28;
             this.label21.Text = "............... $5";
-            this.label21.Click += new System.EventHandler(this.label21_Click);
             // 
             // label22
             // 
@@ -430,8 +428,7 @@
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Name = "frmMenu";
-            this.Text = "gi";
-            this.Load += new System.EventHandler(this.frmMenu_Load);
+            this.Text = "Menu";
             this.ResumeLayout(false);
             this.PerformLayout();
 
